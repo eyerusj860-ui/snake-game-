@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Snake Game</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>🐍 Snake Game</h1>
+
+  <div id="scoreBoard">Score: 0 | High: 0</div>
+
+  <canvas id="game" width="400" height="400"></canvas>
+
+  <!-- 🎮 BUTTON CONTROLS -->
+  <div class="controls">
+    
+    <button onclick="goUp()">⬆️</button>
+
+    <div>
+      <button onclick="goLeft()">⬅️</button>
+      <button onclick="goDown()">⬇️</button>
+      <button onclick="goRight()">➡️</button>
+    </div>
+    
+    <!-- 🐍 skins -->
+    <div class="skins">
+      <button onclick="changeSkin('neon')">Neon</button>
+      <button onclick="changeSkin('fire')">Fire</button>
+      <button onclick="changeSkin('ice')">Ice</button>
+    </div>
+
+    <button onclick="restartGame()">🔄 Restart</button>
+
+  </div>
+  
+  <div id="joystick">
+    <div id="stick"></div>
+  </div>
+  
+  <div id="gameOverScreen" style="display:none;">
+    <h2>💀 Game Over</h2>
+    <p id="finalScore"></p>
+    <button onclick="restartGame()">🔄 እንደገና ጀምር</button>
+  </div>
+
+  <!-- JS FILE -->
+  <script src="script.js"></script>
+
+</body>
+</html>
